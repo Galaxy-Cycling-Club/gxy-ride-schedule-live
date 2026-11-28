@@ -1,61 +1,10 @@
 {
- "updated": "2026-11-28T07:50:36Z",
+ "updated": "2026-11-28T17:33:35Z",
  "collecting_since": "2026-11-11T10:32:48Z",
- "feed_reaches": "2026-11-29T12:30:00.000+0000",
+ "feed_reaches": "2026-11-30T06:00:00.000+0000",
  "club_id": "0d04ac16-6fad-4905-8407-98969e30595d",
  "source": "Zwift public events feed (api/public/events/upcoming)",
  "events": [
-  {
-   "id": 5811392,
-   "name": "GXY 75 ENDURANCE",
-   "start": "2026-11-28T07:15:00Z",
-   "type": "GROUP_RIDE",
-   "sport": "CYCLING",
-   "route_id": 458819181,
-   "map_id": 1,
-   "laps": 0,
-   "distance_m": 0.0,
-   "duration_s": 4500,
-   "pens": [
-    {
-     "label": "C",
-     "wkg_from": 2.3,
-     "wkg_to": 2.7,
-     "range": null,
-     "route_id": 458819181,
-     "laps": 0,
-     "distance_m": 0.0,
-     "duration_s": 4500,
-     "signups": 0
-    },
-    {
-     "label": "D",
-     "wkg_from": 1.7,
-     "wkg_to": 2.2,
-     "range": null,
-     "route_id": 458819181,
-     "laps": 0,
-     "distance_m": 0.0,
-     "duration_s": 4500,
-     "signups": 0
-    }
-   ],
-   "banded": false,
-   "jersey_unlock": true,
-   "category_enforcement": false,
-   "signups": 0,
-   "summary": "Part of the GXY ENDURANCE weekend group of rides",
-   "description": "Part of the GXY ENDURANCE weekend group of rides\n\nThis endurance event on a week by week basis will either be for 75 mins, 75kms or course specific.  \n\nBoth Category C and Category D riders for this event will launch at the same time on the same course.  A gap will be created by the Category C group but the social chat will continue between both groups throughout the endurance ride.\n\nEVENT DYNAMICS\n\nCategory\t- C and D\n\nPower \t\t- C 2.3 > 2.7wkg but expect the event to finish around 2.5wkg based on a 75kg rider\n\t\t          D 1.8 > 2.2wkg but expect the event to finish around 2.0wkg based on a 75kg rider\n\nFence \t\t- Will be set to KICK! used at the leader's discretion\n\nDraft\t\t- Enabled – focus required to stay within the group\n\nSweeper \t- Yes! Red beacon and beacon support riders will have a GXY tag after their name\n\nETHOS \n\nWe at GXY are committed to creating a culture of belonging, inclusivity and compassion empowering people to grow stronger, work together and support one another to achieve shared success on Zwift\n\nGXY – Here together, for you 💜\n\nIf you want to become a member and join our community to race, ride socially, or both, please come and join ideally via our Facebook link:\n\nhttps://www.facebook.com/groups/galaxycyclingclub/\nhttps://www.strava.com/clubs/989894\nhttps://www.instagram.com/galaxycyclingclub\n\nhttps://discord.com/channels/922817854372478986/1052577331396493332",
-   "image": "https://cdn.zwift.com/static/events_headers/cycling/clubs/Galaxy.png",
-   "template_id": null,
-   "tags": [
-    "jerseyunlock",
-    "gxy",
-    "galaxy",
-    "fenced"
-   ],
-   "url": "https://www.zwift.com/events/view/5811392"
-  },
   {
    "id": 5811583,
    "name": "GXY SUMMITS & SWITCHBACKS",
@@ -143,7 +92,7 @@
    "start": "2026-11-29T07:00:00Z",
    "type": "GROUP_RIDE",
    "sport": "CYCLING",
-   "route_id": 1917017591,
+   "route_id": 3453194200,
    "map_id": 1,
    "laps": 0,
    "distance_m": 0.0,
@@ -154,7 +103,7 @@
      "wkg_from": 1.0,
      "wkg_to": 2.6,
      "range": null,
-     "route_id": 1917017591,
+     "route_id": 3453194200,
      "laps": 0,
      "distance_m": 0.0,
      "duration_s": 6000,
@@ -217,6 +166,226 @@
     "showplacements"
    ],
    "url": "https://www.zwift.com/events/view/5813435"
+  },
+  {
+   "id": 5813565,
+   "name": "GXY – INFINITY RAMP",
+   "start": "2026-11-29T15:45:00Z",
+   "type": "GROUP_RIDE",
+   "sport": "CYCLING",
+   "route_id": 3464446734,
+   "map_id": 1,
+   "laps": 3,
+   "distance_m": 0.0,
+   "duration_s": 0,
+   "pens": [
+    {
+     "label": "C",
+     "wkg_from": 2.0,
+     "wkg_to": 3.5,
+     "range": null,
+     "route_id": 3464446734,
+     "laps": 3,
+     "distance_m": 0.0,
+     "duration_s": 0,
+     "signups": 0
+    }
+   ],
+   "banded": false,
+   "jersey_unlock": true,
+   "category_enforcement": true,
+   "signups": 0,
+   "summary": "Our once a week ramped INFINITY",
+   "description": "Our once a week ramped INFINITY \n\nExpect this ride to have a course rotation every four weeks or so, where riders should expect a ramping of power each lap of the event.\n\nA fun event where staying in the draft is essential.\n \nEVENT DYNAMICS\n\nCategory\t-  C\nPower \t- 2.5 > 3.2wkg but expect the event to finish around 2.8wkg based on a 75kg rider.\nFence \t- Will be set to KICK! used at the leader's discretion\nDraft\t- Enabled – focus required to stay within the group\nSweeper \t- No\n\nETHOS \n\nWe at GXY are committed to creating a culture of belonging, inclusivity and compassion empowering people to grow stronger, work together and support one another to achieve shared success on Zwift\n\nGXY – Here together, for you 💜\n\nIf you want to become a member and join our community to race, ride socially, or both, please come and join ideally via our Facebook link:\n\nhttps://www.facebook.com/groups/galaxycyclingclub/\nhttps://www.strava.com/clubs/989894\nhttps://www.instagram.com/galaxycyclingclub\n\nDiscord channel https://discord.com/channels/922817854372478986/1289957146271678514",
+   "image": "https://cdn.zwift.com/static/events_headers/cycling/clubs/Galaxy.png",
+   "template_id": null,
+   "tags": [
+    "gxy",
+    "galaxycc",
+    "galaxy",
+    "jerseyunlock",
+    "fenced",
+    "showplacements",
+    "steering_enabled"
+   ],
+   "url": "https://www.zwift.com/events/view/5813565"
+  },
+  {
+   "id": 5813632,
+   "name": "GXY – TRON - BADGE HUNT",
+   "start": "2026-11-29T18:15:00Z",
+   "type": "GROUP_RIDE",
+   "sport": "CYCLING",
+   "route_id": 1353706660,
+   "map_id": 1,
+   "laps": 0,
+   "distance_m": 0.0,
+   "duration_s": 3600,
+   "pens": [
+    {
+     "label": "D",
+     "wkg_from": 1.8,
+     "wkg_to": 2.4,
+     "range": null,
+     "route_id": 1353706660,
+     "laps": 0,
+     "distance_m": 0.0,
+     "duration_s": 3600,
+     "signups": 0
+    }
+   ],
+   "banded": false,
+   "jersey_unlock": true,
+   "category_enforcement": true,
+   "signups": 0,
+   "summary": "Welcome to our GXY TRON FEST AND BADGE HUNT dual purpose event!",
+   "description": "Welcome to our GXY TRON FEST AND BADGE HUNT dual purpose event!\n\nA weekly event that brings you the best of both worlds, more metres towards that elusive Tron Bike and to tick off those pesky event badges all at a pace that is both achievable and enjoyable!\n\nEVENT DYNAMICS\n\nCategory\t- D\nPower \t- 2.0 > 2.4wkg but expect the event to finish around 2.2wkg based on a 75kg rider.\nFence \t- Will be set to KICK! used at the leader's discretion\nDraft\t- Enabled – focus required to stay within the group, This event may be banded on occasion\nSweeper \t- Yes! Red beacon and beacon support riders will have a GXY tag after their name\n\nETHOS \n\nWe at GXY are committed to creating a culture of belonging, inclusivity and compassion empowering people to grow stronger, work together and support one another to achieve shared success on Zwift\n\nGXY – Here together, for you 💜\n\nIf you want to become a member and join our community to race, ride socially, or both, please come and join ideally via our Facebook link:\n\nhttps://www.facebook.com/groups/galaxycyclingclub/\nhttps://www.strava.com/clubs/989894\nhttps://www.instagram.com/galaxycyclingclub",
+   "image": "https://cdn.zwift.com/static/events_headers/cycling/clubs/Galaxy.png",
+   "template_id": null,
+   "tags": [
+    "thegrade2024",
+    "jerseyunlock",
+    "galaxy",
+    "gxy",
+    "galaxycc",
+    "showplacements",
+    "fenced"
+   ],
+   "url": "https://www.zwift.com/events/view/5813632"
+  },
+  {
+   "id": 5815771,
+   "name": "Zwift Racing League Recon Ride (Galaxy CC)",
+   "start": "2026-11-29T19:00:00Z",
+   "type": "GROUP_RIDE",
+   "sport": "CYCLING",
+   "route_id": 1538375239,
+   "map_id": 10,
+   "laps": 1,
+   "distance_m": 0.0,
+   "duration_s": 0,
+   "pens": [
+    {
+     "label": "C",
+     "wkg_from": 2.5,
+     "wkg_to": 3.0,
+     "range": null,
+     "route_id": 1538375239,
+     "laps": 1,
+     "distance_m": 0.0,
+     "duration_s": 0,
+     "signups": 0
+    }
+   ],
+   "banded": false,
+   "jersey_unlock": false,
+   "category_enforcement": false,
+   "signups": 0,
+   "summary": "This ZRL Group Recon Ride is led by Galaxy CC (https://www.zwift.com/clubs/0d04ac16-6fad-4905-8407-98969e30595d).",
+   "description": "This ZRL Group Recon Ride is led by Galaxy CC (https://www.zwift.com/clubs/0d04ac16-6fad-4905-8407-98969e30595d).\n\nZwift Racing League Group Recon Rides are the official non-competitive Group Rides. Each one is hosted/run by a participating club and will feature racing tips and tricks for the race ahead, an opportunity to ask questions relating to Zwift Racing League and to preview the full course for Tuesday’s ZRL races.\n\nTHE AIM\nWith experienced ride leaders and Zwifters from a reputable Zwift Club, this is your opportunity to ask questions about all things ZRL-related. You'll be able to learn useful course and team tactics and if you are new to ZRL - perhaps even find a team to race with too!\n\nThere are multiple Group Recon Rides to choose from each day at various times and each will operate at the advertised paces (pace is based on your Zwift Pace Group).\n\nWHAT IS THE ZRL?\nIntroducing the spectacular Zwift Racing League (ZRL) - a turbocharged online bike racing extravaganza that's rewriting the rules of competition. With a staggering 180 community divisions, 1,800 electrifying teams, and a whopping 14,000 fierce racers per 6-week round, the ZRL stands as the undisputed heavyweight champion of online bike racing competitions worldwide.\n\nThis high-octane spectacle is masterfully orchestrated by our powerhouse partners, WTRL, who leave no stone unturned in delivering an unparalleled racing experience. But remember, this race is an invitation-only affair, so if you dare to join the ranks of speed demons and thrill-seekers, you'll need to hitch a ride with one of the esteemed existing teams. Fear not, though, for WTRL's website (www.WTRL.racing) is your portal to all the insider intel - schedule, rules, and even a team that perfectly aligns with your fiery spirit!\n\nIf you want to gather your own team, you register for the next Round of ZRL at www.wtrl.racing/zwift-racing-league/.\n\n\n#zrlrecon #wtrl #zrl #galaxy",
+   "image": "https://cdn.zwift.com/static/events_headers/cycling/special/zwiftracingleague_reconride_2024august.jpg",
+   "template_id": null,
+   "tags": [
+    "wtrl",
+    "zrlrecon",
+    "zrl21",
+    "zrl_pts",
+    "zrl_arch",
+    "no_flagging",
+    "new_race_results",
+    "nobraking",
+    "galaxy",
+    "fenced"
+   ],
+   "url": "https://www.zwift.com/events/view/5815771"
+  },
+  {
+   "id": 5816841,
+   "name": "Zwift Racing League Recon Ride (Galaxy CC)",
+   "start": "2026-11-29T19:05:00Z",
+   "type": "GROUP_RIDE",
+   "sport": "CYCLING",
+   "route_id": 2143464829,
+   "map_id": 10,
+   "laps": 1,
+   "distance_m": 0.0,
+   "duration_s": 0,
+   "pens": [
+    {
+     "label": "A",
+     "wkg_from": 4.0,
+     "wkg_to": 4.5,
+     "range": null,
+     "route_id": 2143464829,
+     "laps": 1,
+     "distance_m": 0.0,
+     "duration_s": 0,
+     "signups": 0
+    }
+   ],
+   "banded": false,
+   "jersey_unlock": false,
+   "category_enforcement": false,
+   "signups": 0,
+   "summary": "This ZRL Group Recon Ride is led by Galaxy CC (https://www.zwift.com/clubs/0d04ac16-6fad-4905-8407-98969e30595d).",
+   "description": "This ZRL Group Recon Ride is led by Galaxy CC (https://www.zwift.com/clubs/0d04ac16-6fad-4905-8407-98969e30595d).\n\nZwift Racing League Group Recon Rides are the official non-competitive Group Rides. Each one is hosted/run by a participating club and will feature racing tips and tricks for the race ahead, an opportunity to ask questions relating to Zwift Racing League and to preview the full course for Tuesday’s ZRL races.\n\nTHE AIM\nWith experienced ride leaders and Zwifters from a reputable Zwift Club, this is your opportunity to ask questions about all things ZRL-related. You'll be able to learn useful course and team tactics and if you are new to ZRL - perhaps even find a team to race with too!\n\nThere are multiple Group Recon Rides to choose from each day at various times and each will operate at the advertised paces (pace is based on your Zwift Pace Group).\n\nWHAT IS THE ZRL?\nIntroducing the spectacular Zwift Racing League (ZRL) - a turbocharged online bike racing extravaganza that's rewriting the rules of competition. With a staggering 180 community divisions, 1,800 electrifying teams, and a whopping 14,000 fierce racers per 6-week round, the ZRL stands as the undisputed heavyweight champion of online bike racing competitions worldwide.\n\nThis high-octane spectacle is masterfully orchestrated by our powerhouse partners, WTRL, who leave no stone unturned in delivering an unparalleled racing experience. But remember, this race is an invitation-only affair, so if you dare to join the ranks of speed demons and thrill-seekers, you'll need to hitch a ride with one of the esteemed existing teams. Fear not, though, for WTRL's website (www.WTRL.racing) is your portal to all the insider intel - schedule, rules, and even a team that perfectly aligns with your fiery spirit!\n\nIf you want to gather your own team, you register for the next Round of ZRL at www.wtrl.racing/zwift-racing-league/.\n\n\n#zrlrecon #wtrl #zrl #galaxy",
+   "image": "https://cdn.zwift.com/static/events_headers/cycling/special/zwiftracingleague_reconride_2024august.jpg",
+   "template_id": null,
+   "tags": [
+    "wtrl",
+    "zrlrecon",
+    "zrl21",
+    "zrl_pts",
+    "zrl_arch",
+    "no_flagging",
+    "new_race_results",
+    "nobraking",
+    "galaxy",
+    "fenced"
+   ],
+   "url": "https://www.zwift.com/events/view/5816841"
+  },
+  {
+   "id": 5815190,
+   "name": "GXY BOOST! INTERVAL GROUP RIDE [3.0-4.0 wkg] CAT B",
+   "start": "2026-11-30T05:15:00Z",
+   "type": "GROUP_RIDE",
+   "sport": "CYCLING",
+   "route_id": 162354031,
+   "map_id": 1,
+   "laps": 0,
+   "distance_m": 0.0,
+   "duration_s": 3600,
+   "pens": [
+    {
+     "label": "B",
+     "wkg_from": 3.0,
+     "wkg_to": 4.0,
+     "range": null,
+     "route_id": 162354031,
+     "laps": 0,
+     "distance_m": 0.0,
+     "duration_s": 3600,
+     "signups": 0
+    }
+   ],
+   "banded": false,
+   "jersey_unlock": true,
+   "category_enforcement": false,
+   "signups": 0,
+   "summary": "Welcome to GXY BOOST!",
+   "description": "Welcome to GXY BOOST!\n\nThis is a twice weekly interval event which is targeted at riders looking to develop strength and endurance.\n\nThe events are open to all riders not just category B , but also those moving from rides of lower intensity.\n\nBOOST! rides will be generally focusing between Vo2 and Threshold so expect the average wkg to finish between the advertised power range based on a 75kg rider .\n\nThe sessions will be between 60 -90 minutes duration depending on intensity, course chosen or ride leader.\n\nThere will be no red sweeping beacon, so if you drop from the group simply continue the workout at your own pace.\n\nWe will of course continue to support you throughout the ride, just hang on in there and try and make it through to the end!\n\nFeel free to join in the fun during the ride by using the messaging system or if you prefer our dedicated BOOST!\n\nDiscord channel.\nGXY are a friendly and supportive club who strive to help others succeed and we are of course looking forward to riding with you.\n\nEVENT DYNAMICS\n\nCategory\t- B\n\nPower      \t- 3.0 > 4.0 wkg but expect the event to finish with an average power around 3.5wkg based on a \t75kg rider\n\nFence\t- Enabled to KICK when in use, used at the leader's discretion\nDraft\t- Enabled – focus required to stay within the group\n\nSweeper\t- No\n\nIf you want to become a member and join our community to race, ride socially, or both, please come and join ideally via our Facebook link.\n\nhttps://www.facebook.com/groups/galaxycyclingclub/\nhttps://www.strava.com/clubs/989894\nhttps://www.instagram.com/galaxycyclingclub",
+   "image": "https://cdn.zwift.com/static/events_headers/cycling/clubs/Galaxy.png",
+   "template_id": null,
+   "tags": [
+    "gxy",
+    "galaxycc",
+    "galaxy",
+    "jerseyunlock",
+    "fenced",
+    "ttbikesdraft"
+   ],
+   "url": "https://www.zwift.com/events/view/5815190"
   }
  ]
 }
