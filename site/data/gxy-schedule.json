@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T17:52:12Z",
+ "updated": "2026-11-30T00:17:28Z",
  "collecting_since": "2026-11-11T10:32:48Z",
- "feed_reaches": "2026-12-01T05:40:00.000+0000",
+ "feed_reaches": "2026-12-01T10:20:00.000+0000",
  "club_id": "0d04ac16-6fad-4905-8407-98969e30595d",
  "source": "Zwift public events feed (api/public/events/upcoming)",
  "stale_days": 8,
@@ -50,8 +50,8 @@
    "next_start": "2026-11-30T05:15:00Z",
    "next_url": "https://www.zwift.com/events/view/5815190",
    "first_seen": "2026-11-14T22:25:38Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 13,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 14,
    "source": "zwift-public-feed"
   },
   {
@@ -96,8 +96,8 @@
    "next_start": "2026-11-30T06:10:00Z",
    "next_url": "https://www.zwift.com/events/view/5815199",
    "first_seen": "2026-11-14T22:25:38Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 12,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 13,
    "source": "zwift-public-feed"
   },
   {
@@ -143,8 +143,8 @@
    "next_start": "2026-11-30T07:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5815210",
    "first_seen": "2026-11-14T22:25:38Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 13,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 14,
    "source": "zwift-public-feed"
   },
   {
@@ -189,8 +189,8 @@
    "next_start": "2026-11-30T11:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5815267",
    "first_seen": "2026-11-15T06:34:00Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 10,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 11,
    "source": "zwift-public-feed"
   },
   {
@@ -234,16 +234,16 @@
    "next_start": "2026-11-30T16:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5815358",
    "first_seen": "2026-11-15T16:22:31Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 10,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 11,
    "source": "zwift-public-feed"
   },
   {
    "name": "GXY  ORBIT",
    "type": "GROUP_RIDE",
    "sport": "CYCLING",
-   "route_id": 2592027600,
-   "map_id": 5,
+   "route_id": 1776635757,
+   "map_id": 10,
    "laps": 0,
    "distance_m": 0.0,
    "duration_s": 3600,
@@ -253,7 +253,7 @@
      "wkg_from": 1.7,
      "wkg_to": 2.3,
      "range": null,
-     "route_id": 2592027600,
+     "route_id": 1776635757,
      "laps": 0,
      "distance_m": 0.0,
      "duration_s": 3600,
@@ -279,8 +279,8 @@
    "next_start": "2026-11-30T18:30:00Z",
    "next_url": "https://www.zwift.com/events/view/5815448",
    "first_seen": "2026-11-15T16:22:31Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 10,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 11,
    "source": "zwift-public-feed"
   },
   {
@@ -325,8 +325,8 @@
    "next_start": "2026-11-30T19:00:00Z",
    "next_url": "https://www.zwift.com/events/view/5815483",
    "first_seen": "2026-11-15T16:22:31Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 9,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 10,
    "source": "zwift-public-feed"
   },
   {
@@ -372,29 +372,29 @@
    "next_start": "2026-11-30T19:15:00Z",
    "next_url": "https://www.zwift.com/events/view/5815523",
    "first_seen": "2026-11-15T16:22:31Z",
-   "last_seen": "2026-11-29T17:52:12Z",
-   "times_seen": 9,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 10,
    "source": "zwift-public-feed"
   },
   {
    "name": "GXY SURGE",
    "type": "GROUP_RIDE",
    "sport": "CYCLING",
-   "route_id": 3866241330,
-   "map_id": 1,
-   "laps": 6,
+   "route_id": 3407362320,
+   "map_id": 9,
+   "laps": 0,
    "distance_m": 0.0,
-   "duration_s": 0,
+   "duration_s": 3000,
    "pens": [
     {
      "label": "D",
      "wkg_from": 1.6,
      "wkg_to": 2.5,
      "range": null,
-     "route_id": 3866241330,
-     "laps": 6,
+     "route_id": 3407362320,
+     "laps": 0,
      "distance_m": 0.0,
-     "duration_s": 0,
+     "duration_s": 3000,
      "signups": 0
     }
    ],
@@ -416,11 +416,11 @@
    "weekday_utc": 1,
    "weekday_name_utc": "Tuesday",
    "time_utc": "06:10",
-   "next_start": "2026-11-24T06:10:00Z",
-   "next_url": "https://www.zwift.com/events/view/5804273",
+   "next_start": "2026-12-01T06:10:00Z",
+   "next_url": "https://www.zwift.com/events/view/5817265",
    "first_seen": "2026-11-15T22:49:35Z",
-   "last_seen": "2026-11-24T02:13:03Z",
-   "times_seen": 10,
+   "last_seen": "2026-11-30T00:17:28Z",
+   "times_seen": 11,
    "source": "zwift-public-feed"
   },
   {
