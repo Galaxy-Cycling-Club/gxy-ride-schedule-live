@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T18:14:57Z",
+ "updated": "2026-12-13T07:35:49Z",
  "collecting_since": "2026-11-11T10:32:48Z",
- "feed_reaches": "2026-12-14T06:00:00.000+0000",
+ "feed_reaches": "2026-12-14T15:30:59.000+0000",
  "club_id": "0d04ac16-6fad-4905-8407-98969e30595d",
  "source": "Zwift public events feed (api/public/events/upcoming)",
  "stale_days": 8,
@@ -50,8 +50,8 @@
    "next_start": "2026-12-14T05:15:00Z",
    "next_url": "https://www.zwift.com/events/view/5847021",
    "first_seen": "2026-11-14T22:25:38Z",
-   "last_seen": "2026-12-12T18:14:57Z",
-   "times_seen": 20,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 21,
    "source": "zwift-public-feed"
   },
   {
@@ -93,19 +93,19 @@
    "weekday_utc": 0,
    "weekday_name_utc": "Monday",
    "time_utc": "06:10",
-   "next_start": "2026-12-07T06:10:00Z",
-   "next_url": "https://www.zwift.com/events/view/5829474",
+   "next_start": "2026-12-14T06:10:00Z",
+   "next_url": "https://www.zwift.com/events/view/5847031",
    "first_seen": "2026-11-14T22:25:38Z",
-   "last_seen": "2026-12-07T00:14:09Z",
-   "times_seen": 18,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 19,
    "source": "zwift-public-feed"
   },
   {
    "name": "GXY  COFFEE CRUISE",
    "type": "GROUP_RIDE",
    "sport": "CYCLING",
-   "route_id": 3407362320,
-   "map_id": 9,
+   "route_id": 2569385980,
+   "map_id": 1,
    "laps": 0,
    "distance_m": 0.0,
    "duration_s": 3600,
@@ -115,7 +115,7 @@
      "wkg_from": 2.3,
      "wkg_to": 2.8,
      "range": null,
-     "route_id": 3407362320,
+     "route_id": 2569385980,
      "laps": 0,
      "distance_m": 0.0,
      "duration_s": 3600,
@@ -140,20 +140,20 @@
    "weekday_utc": 0,
    "weekday_name_utc": "Monday",
    "time_utc": "07:45",
-   "next_start": "2026-12-07T07:45:00Z",
-   "next_url": "https://www.zwift.com/events/view/5829484",
+   "next_start": "2026-12-14T07:45:00Z",
+   "next_url": "https://www.zwift.com/events/view/5847041",
    "first_seen": "2026-11-14T22:25:38Z",
-   "last_seen": "2026-12-07T00:14:09Z",
-   "times_seen": 18,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 19,
    "source": "zwift-public-feed"
   },
   {
    "name": "GXY BANDWAGON - BANDED",
    "type": "GROUP_RIDE",
    "sport": "CYCLING",
-   "route_id": 1600198346,
-   "map_id": 10,
-   "laps": 3,
+   "route_id": 5103974,
+   "map_id": 4,
+   "laps": 2,
    "distance_m": 0.0,
    "duration_s": 0,
    "pens": [
@@ -162,8 +162,8 @@
      "wkg_from": 1.0,
      "wkg_to": 5.0,
      "range": null,
-     "route_id": 1600198346,
-     "laps": 3,
+     "route_id": 5103974,
+     "laps": 2,
      "distance_m": 0.0,
      "duration_s": 0,
      "signups": 0
@@ -186,11 +186,11 @@
    "weekday_utc": 0,
    "weekday_name_utc": "Monday",
    "time_utc": "11:45",
-   "next_start": "2026-12-07T11:45:00Z",
-   "next_url": "https://www.zwift.com/events/view/5829542",
+   "next_start": "2026-12-14T11:45:00Z",
+   "next_url": "https://www.zwift.com/events/view/5847107",
    "first_seen": "2026-11-15T06:34:00Z",
-   "last_seen": "2026-12-07T08:21:51Z",
-   "times_seen": 16,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 17,
    "source": "zwift-public-feed"
   },
   {
@@ -1643,8 +1643,8 @@
    "next_start": "2026-12-13T09:10:00Z",
    "next_url": "https://www.zwift.com/events/view/5844782",
    "first_seen": "2026-11-14T10:27:54Z",
-   "last_seen": "2026-12-12T18:14:57Z",
-   "times_seen": 18,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 19,
    "source": "zwift-public-feed"
   },
   {
@@ -1692,8 +1692,8 @@
    "next_start": "2026-12-13T15:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5844931",
    "first_seen": "2026-11-14T18:02:15Z",
-   "last_seen": "2026-12-12T18:14:57Z",
-   "times_seen": 14,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 15,
    "source": "zwift-public-feed"
   },
   {
@@ -1741,8 +1741,8 @@
    "next_start": "2026-12-13T18:15:00Z",
    "next_url": "https://www.zwift.com/events/view/5845004",
    "first_seen": "2026-11-14T18:02:15Z",
-   "last_seen": "2026-12-12T18:14:57Z",
-   "times_seen": 16,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 17,
    "source": "zwift-public-feed"
   },
   {
@@ -1793,8 +1793,8 @@
    "next_start": "2026-12-13T19:00:00Z",
    "next_url": "https://www.zwift.com/events/view/5850100",
    "first_seen": "2026-11-14T18:02:15Z",
-   "last_seen": "2026-12-12T18:14:57Z",
-   "times_seen": 16,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 17,
    "source": "zwift-public-feed"
   },
   {
@@ -1845,8 +1845,8 @@
    "next_start": "2026-12-13T19:05:00Z",
    "next_url": "https://www.zwift.com/events/view/5850102",
    "first_seen": "2026-11-28T17:33:35Z",
-   "last_seen": "2026-12-12T18:14:57Z",
-   "times_seen": 9,
+   "last_seen": "2026-12-13T07:35:49Z",
+   "times_seen": 10,
    "source": "zwift-public-feed"
   }
  ]
