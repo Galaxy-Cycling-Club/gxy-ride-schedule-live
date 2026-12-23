@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T19:20:20Z",
+ "updated": "2026-12-23T01:24:42Z",
  "collecting_since": "2026-11-11T10:32:48Z",
- "feed_reaches": "2026-12-23T19:30:00.000+0000",
+ "feed_reaches": "2026-12-24T02:30:00.000+0000",
  "club_id": "0d04ac16-6fad-4905-8407-98969e30595d",
  "source": "Zwift public events feed (api/public/events/upcoming)",
  "stale_days": 8,
@@ -617,9 +617,9 @@
    "sport": "CYCLING",
    "route_id": 3266658632,
    "map_id": 1,
-   "laps": 0,
+   "laps": 8,
    "distance_m": 0.0,
-   "duration_s": 3000,
+   "duration_s": 0,
    "pens": [
     {
      "label": "C",
@@ -627,9 +627,9 @@
      "wkg_to": 3.2,
      "range": null,
      "route_id": 3266658632,
-     "laps": 0,
+     "laps": 8,
      "distance_m": 0.0,
-     "duration_s": 3000,
+     "duration_s": 0,
      "signups": 0
     }
    ],
@@ -655,8 +655,8 @@
    "next_start": "2026-12-23T06:10:00Z",
    "next_url": "https://www.zwift.com/events/view/5866815",
    "first_seen": "2026-11-17T16:00:21Z",
-   "last_seen": "2026-12-22T19:20:20Z",
-   "times_seen": 10,
+   "last_seen": "2026-12-23T01:24:42Z",
+   "times_seen": 11,
    "source": "zwift-public-feed"
   },
   {
@@ -702,8 +702,8 @@
    "next_start": "2026-12-23T07:10:00Z",
    "next_url": "https://www.zwift.com/events/view/5866859",
    "first_seen": "2026-11-17T16:00:21Z",
-   "last_seen": "2026-12-22T19:20:20Z",
-   "times_seen": 10,
+   "last_seen": "2026-12-23T01:24:42Z",
+   "times_seen": 11,
    "source": "zwift-public-feed"
   },
   {
@@ -748,8 +748,8 @@
    "next_start": "2026-12-23T11:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5866950",
    "first_seen": "2026-11-11T10:32:48Z",
-   "last_seen": "2026-12-22T19:20:20Z",
-   "times_seen": 14,
+   "last_seen": "2026-12-23T01:24:42Z",
+   "times_seen": 15,
    "source": "zwift-public-feed"
   },
   {
@@ -793,16 +793,16 @@
    "next_start": "2026-12-23T16:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5867067",
    "first_seen": "2026-11-11T10:32:48Z",
-   "last_seen": "2026-12-22T19:20:20Z",
-   "times_seen": 12,
+   "last_seen": "2026-12-23T01:24:42Z",
+   "times_seen": 13,
    "source": "zwift-public-feed"
   },
   {
    "name": "GXY MONKEY MADNESS",
    "type": "GROUP_RIDE",
    "sport": "CYCLING",
-   "route_id": 3381223955,
-   "map_id": 11,
+   "route_id": 686828068,
+   "map_id": 1,
    "laps": 0,
    "distance_m": 0.0,
    "duration_s": 3600,
@@ -812,7 +812,7 @@
      "wkg_from": 2.8,
      "wkg_to": 3.2,
      "range": null,
-     "route_id": 3381223955,
+     "route_id": 686828068,
      "laps": 0,
      "distance_m": 0.0,
      "duration_s": 3600,
@@ -842,8 +842,8 @@
    "next_start": "2026-12-23T16:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5867066",
    "first_seen": "2026-11-11T10:32:48Z",
-   "last_seen": "2026-12-22T19:20:20Z",
-   "times_seen": 12,
+   "last_seen": "2026-12-23T01:24:42Z",
+   "times_seen": 13,
    "source": "zwift-public-feed"
   },
   {
@@ -888,8 +888,8 @@
    "next_start": "2026-12-23T18:30:00Z",
    "next_url": "https://www.zwift.com/events/view/5867191",
    "first_seen": "2026-11-11T10:32:48Z",
-   "last_seen": "2026-12-22T19:20:20Z",
-   "times_seen": 12,
+   "last_seen": "2026-12-23T01:24:42Z",
+   "times_seen": 13,
    "source": "zwift-public-feed"
   },
   {
