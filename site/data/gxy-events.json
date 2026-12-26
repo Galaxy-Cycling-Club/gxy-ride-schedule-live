@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T01:11:44Z",
+ "updated": "2026-12-26T09:59:45Z",
  "collecting_since": "2026-11-11T10:32:48Z",
- "feed_reaches": "2026-12-27T10:00:00.000+0000",
+ "feed_reaches": "2026-12-27T16:00:00.000+0000",
  "club_id": "0d04ac16-6fad-4905-8407-98969e30595d",
  "source": "Zwift public events feed (api/public/events/upcoming)",
  "events": [
@@ -62,21 +62,21 @@
    "start": "2026-12-26T15:45:00Z",
    "type": "GROUP_RIDE",
    "sport": "CYCLING",
-   "route_id": 4123597378,
-   "map_id": 1,
-   "laps": 1,
+   "route_id": 1776635757,
+   "map_id": 10,
+   "laps": 0,
    "distance_m": 0.0,
-   "duration_s": 0,
+   "duration_s": 3600,
    "pens": [
     {
      "label": "C",
      "wkg_from": 2.5,
      "wkg_to": 3.2,
      "range": null,
-     "route_id": 4123597378,
-     "laps": 1,
+     "route_id": 1776635757,
+     "laps": 0,
      "distance_m": 0.0,
-     "duration_s": 0,
+     "duration_s": 3600,
      "signups": 0
     }
    ],
@@ -218,6 +218,49 @@
     "showplacements"
    ],
    "url": "https://www.zwift.com/events/view/5880557"
+  },
+  {
+   "id": 5880691,
+   "name": "GXY – INFINITY RAMP",
+   "start": "2026-12-27T15:45:00Z",
+   "type": "GROUP_RIDE",
+   "sport": "CYCLING",
+   "route_id": 764392844,
+   "map_id": 11,
+   "laps": 0,
+   "distance_m": 0.0,
+   "duration_s": 3600,
+   "pens": [
+    {
+     "label": "C",
+     "wkg_from": 2.0,
+     "wkg_to": 3.5,
+     "range": null,
+     "route_id": 764392844,
+     "laps": 0,
+     "distance_m": 0.0,
+     "duration_s": 3600,
+     "signups": 0
+    }
+   ],
+   "banded": false,
+   "jersey_unlock": true,
+   "category_enforcement": true,
+   "signups": 0,
+   "summary": "Our once a week ramped INFINITY",
+   "description": "Our once a week ramped INFINITY \n\nExpect this ride to have a course rotation every four weeks or so, where riders should expect a ramping of power each lap of the event.\n\nA fun event where staying in the draft is essential.\n \nEVENT DYNAMICS\n\nCategory\t-  C\nPower \t- 2.5 > 3.2wkg but expect the event to finish around 2.8wkg based on a 75kg rider.\nFence \t- Will be set to KICK! used at the leader's discretion\nDraft\t- Enabled – focus required to stay within the group\nSweeper \t- No\n\nETHOS \n\nWe at GXY are committed to creating a culture of belonging, inclusivity and compassion empowering people to grow stronger, work together and support one another to achieve shared success on Zwift\n\nGXY – Here together, for you 💜\n\nIf you want to become a member and join our community to race, ride socially, or both, please come and join ideally via our Facebook link:\n\nhttps://www.facebook.com/groups/galaxycyclingclub/\nhttps://www.strava.com/clubs/989894\nhttps://www.instagram.com/galaxycyclingclub\n\nDiscord channel https://discord.com/channels/922817854372478986/1289957146271678514",
+   "image": "https://cdn.zwift.com/static/events_headers/cycling/clubs/Galaxy.png",
+   "template_id": null,
+   "tags": [
+    "gxy",
+    "galaxycc",
+    "galaxy",
+    "jerseyunlock",
+    "fenced",
+    "showplacements",
+    "steering_enabled"
+   ],
+   "url": "https://www.zwift.com/events/view/5880691"
   }
  ]
 }
