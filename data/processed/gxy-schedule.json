@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T23:37:23Z",
+ "updated": "2027-01-01T06:56:05Z",
  "collecting_since": "2026-11-11T10:32:48Z",
- "feed_reaches": "2027-01-02T12:00:00.000+0000",
+ "feed_reaches": "2027-01-02T15:15:00.000+0000",
  "club_id": "0d04ac16-6fad-4905-8407-98969e30595d",
  "source": "Zwift public events feed (api/public/events/upcoming)",
  "stale_days": 8,
@@ -1313,8 +1313,8 @@
    "next_start": "2027-01-01T07:10:00Z",
    "next_url": "https://www.zwift.com/events/view/5889422",
    "first_seen": "2026-11-12T11:12:28Z",
-   "last_seen": "2026-12-31T23:37:23Z",
-   "times_seen": 27,
+   "last_seen": "2027-01-01T06:56:05Z",
+   "times_seen": 28,
    "source": "zwift-public-feed"
   },
   {
@@ -1359,8 +1359,8 @@
    "next_start": "2027-01-01T11:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5889476",
    "first_seen": "2026-11-12T11:12:28Z",
-   "last_seen": "2026-12-31T23:37:23Z",
-   "times_seen": 28,
+   "last_seen": "2027-01-01T06:56:05Z",
+   "times_seen": 29,
    "source": "zwift-public-feed"
   },
   {
@@ -1405,8 +1405,8 @@
    "next_start": "2027-01-01T16:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5889576",
    "first_seen": "2026-11-12T14:51:58Z",
-   "last_seen": "2026-12-31T23:37:23Z",
-   "times_seen": 25,
+   "last_seen": "2027-01-01T06:56:05Z",
+   "times_seen": 26,
    "source": "zwift-public-feed"
   },
   {
@@ -1451,8 +1451,8 @@
    "next_start": "2027-01-01T17:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5889602",
    "first_seen": "2026-11-12T19:54:46Z",
-   "last_seen": "2026-12-31T23:37:23Z",
-   "times_seen": 23,
+   "last_seen": "2027-01-01T06:56:05Z",
+   "times_seen": 24,
    "source": "zwift-public-feed"
   },
   {
@@ -1499,8 +1499,8 @@
    "next_start": "2027-01-01T18:30:00Z",
    "next_url": "https://www.zwift.com/events/view/5889638",
    "first_seen": "2026-11-12T19:54:46Z",
-   "last_seen": "2026-12-31T23:37:23Z",
-   "times_seen": 22,
+   "last_seen": "2027-01-01T06:56:05Z",
+   "times_seen": 23,
    "source": "zwift-public-feed"
   },
   {
@@ -1556,8 +1556,8 @@
    "next_start": "2027-01-02T07:15:00Z",
    "next_url": "https://www.zwift.com/events/view/5890994",
    "first_seen": "2026-11-13T01:51:00Z",
-   "last_seen": "2026-12-31T23:37:23Z",
-   "times_seen": 28,
+   "last_seen": "2027-01-01T06:56:05Z",
+   "times_seen": 29,
    "source": "zwift-public-feed"
   },
   {
