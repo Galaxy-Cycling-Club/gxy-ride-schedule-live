@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T23:38:55Z",
+ "updated": "2027-01-02T06:17:23Z",
  "collecting_since": "2026-11-11T10:32:48Z",
- "feed_reaches": "2027-01-03T10:10:00.000+0000",
+ "feed_reaches": "2027-01-03T12:45:00.000+0000",
  "club_id": "0d04ac16-6fad-4905-8407-98969e30595d",
  "source": "Zwift public events feed (api/public/events/upcoming)",
  "stale_days": 8,
@@ -1556,8 +1556,8 @@
    "next_start": "2027-01-02T07:15:00Z",
    "next_url": "https://www.zwift.com/events/view/5890994",
    "first_seen": "2026-11-13T01:51:00Z",
-   "last_seen": "2027-01-01T23:38:55Z",
-   "times_seen": 31,
+   "last_seen": "2027-01-02T06:17:23Z",
+   "times_seen": 32,
    "source": "zwift-public-feed"
   },
   {
@@ -1603,8 +1603,8 @@
    "next_start": "2027-01-02T15:45:00Z",
    "next_url": "https://www.zwift.com/events/view/5891210",
    "first_seen": "2026-11-13T19:42:50Z",
-   "last_seen": "2027-01-01T23:38:55Z",
-   "times_seen": 25,
+   "last_seen": "2027-01-02T06:17:23Z",
+   "times_seen": 26,
    "source": "zwift-public-feed"
   },
   {
@@ -1650,8 +1650,8 @@
    "next_start": "2027-01-03T06:30:00Z",
    "next_url": "https://www.zwift.com/events/view/5892762",
    "first_seen": "2026-11-14T01:27:04Z",
-   "last_seen": "2027-01-01T23:38:55Z",
-   "times_seen": 34,
+   "last_seen": "2027-01-02T06:17:23Z",
+   "times_seen": 35,
    "source": "zwift-public-feed"
   },
   {
@@ -1696,8 +1696,8 @@
    "next_start": "2027-01-03T07:00:00Z",
    "next_url": "https://www.zwift.com/events/view/5892774",
    "first_seen": "2026-11-14T01:27:04Z",
-   "last_seen": "2027-01-01T23:38:55Z",
-   "times_seen": 34,
+   "last_seen": "2027-01-02T06:17:23Z",
+   "times_seen": 35,
    "source": "zwift-public-feed"
   },
   {
@@ -1743,8 +1743,8 @@
    "next_start": "2027-01-03T09:10:00Z",
    "next_url": "https://www.zwift.com/events/view/5892851",
    "first_seen": "2026-11-14T10:27:54Z",
-   "last_seen": "2027-01-01T23:38:55Z",
-   "times_seen": 31,
+   "last_seen": "2027-01-02T06:17:23Z",
+   "times_seen": 32,
    "source": "zwift-public-feed"
   },
   {
